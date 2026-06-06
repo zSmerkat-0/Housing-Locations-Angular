@@ -1,0 +1,37 @@
+.brand-header {
+  align-items: center;
+  background: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+  display: flex;
+  height: 72px;
+  padding: 0 clamp(1rem, 4vw, 4rem);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.brand {
+  align-items: center;
+  color: #111827;
+  display: inline-flex;
+  font-size: 1.08rem;
+  font-weight: 700;
+  gap: 0.75rem;
+  text-decoration: none;
+}
+
+.brand-mark {
+  align-items: center;
+  background: #00837a;
+  border-radius: 8px;
+  color: #ffffff;
+  display: inline-flex;
+  font-size: 0.78rem;
+  height: 36px;
+  justify-content: center;
+  width: 36px;
+}
+
+main {
+  min-height: calc(100vh - 72px);
+}

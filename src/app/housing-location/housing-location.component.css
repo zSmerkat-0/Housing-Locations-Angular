@@ -1,0 +1,38 @@
+.listing {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  height: 100%;
+  overflow: hidden;
+}
+
+.listing-photo {
+  aspect-ratio: 4 / 3;
+  display: block;
+  object-fit: cover;
+  width: 100%;
+}
+
+.listing-content {
+  display: grid;
+  gap: 0.65rem;
+  padding: 1rem;
+}
+
+h2 {
+  color: #111827;
+  font-size: 1.05rem;
+  line-height: 1.25;
+  margin: 0;
+}
+
+p {
+  color: #4b5563;
+  margin: 0;
+}
+
+a {
+  color: #00837a;
+  font-weight: 800;
+  text-decoration: none;
+}

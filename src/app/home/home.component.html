@@ -1,0 +1,25 @@
+<section class="search-panel">
+  <div>
+    <p class="eyebrow">Angular Beginners</p>
+    <h1>Find homes that match your next move</h1>
+  </div>
+
+  <form class="search" role="search">
+    <input
+      #filter
+      type="search"
+      placeholder="Filter by city"
+      aria-label="Filter locations by city"
+      (input)="filterResults(filter.value)"
+    />
+    <button type="button" (click)="filterResults(filter.value)">Search</button>
+  </form>
+</section>
+
+<section class="results">
+  @for (housingLocation of filteredLocationList; track housingLocation.id) {
+    <app-housing-location [housingLocation]="housingLocation" />
+  } @empty {
+    <p class="empty">No housing locations match that city.</p>
+  }
+</section>

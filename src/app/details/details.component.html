@@ -1,0 +1,56 @@
+@if (housingLocation) {
+  <section class="details">
+    <img class="location-photo" [src]="housingLocation.photo" [alt]="housingLocation.name" />
+
+    <article class="location-info">
+      <a class="back-link" routerLink="/">Back to listings</a>
+      <h1>{{ housingLocation.name }}</h1>
+      <p class="location">{{ housingLocation.city }}, {{ housingLocation.state }}</p>
+
+      <dl>
+        <div>
+          <dt>Available units</dt>
+          <dd>{{ housingLocation.availableUnits }}</dd>
+        </div>
+        <div>
+          <dt>Wi-Fi</dt>
+          <dd>{{ housingLocation.wifi ? 'Yes' : 'No' }}</dd>
+        </div>
+        <div>
+          <dt>Laundry</dt>
+          <dd>{{ housingLocation.laundry ? 'Yes' : 'No' }}</dd>
+        </div>
+      </dl>
+
+      <form [formGroup]="applyForm" (submit)="submitApplication()">
+        <h2>Apply now</h2>
+
+        <label>
+          First name
+          <input type="text" formControlName="firstName" />
+        </label>
+
+        <label>
+          Last name
+          <input type="text" formControlName="lastName" />
+        </label>
+
+        <label>
+          Email
+          <input type="email" formControlName="email" />
+        </label>
+
+        <button type="submit">Submit application</button>
+
+        @if (submitted) {
+          <p class="success">Application submitted successfully.</p>
+        }
+      </form>
+    </article>
+  </section>
+} @else {
+  <section class="not-found">
+    <h1>Housing location not found</h1>
+    <a routerLink="/">Return home</a>
+  </section>
+}

@@ -1,0 +1,124 @@
+.details {
+  display: grid;
+  gap: clamp(1.5rem, 4vw, 3rem);
+  grid-template-columns: minmax(280px, 1fr) minmax(320px, 540px);
+  padding: clamp(1rem, 4vw, 4rem);
+}
+
+.location-photo {
+  aspect-ratio: 4 / 3;
+  border-radius: 8px;
+  height: auto;
+  object-fit: cover;
+  width: 100%;
+}
+
+.location-info {
+  align-self: start;
+  display: grid;
+  gap: 1.25rem;
+}
+
+.back-link,
+.not-found a {
+  color: #00837a;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+h1 {
+  color: #111827;
+  font-size: clamp(2rem, 4vw, 3.4rem);
+  line-height: 1.05;
+  margin: 0;
+}
+
+.location {
+  color: #4b5563;
+  font-size: 1.08rem;
+  margin: 0;
+}
+
+dl {
+  display: grid;
+  gap: 0.75rem;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin: 0;
+}
+
+dl div,
+form {
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 1rem;
+}
+
+dt {
+  color: #6b7280;
+  font-size: 0.78rem;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+dd {
+  color: #111827;
+  font-size: 1.4rem;
+  font-weight: 800;
+  margin: 0.25rem 0 0;
+}
+
+form {
+  display: grid;
+  gap: 1rem;
+}
+
+h2 {
+  margin: 0;
+}
+
+label {
+  color: #374151;
+  display: grid;
+  font-weight: 700;
+  gap: 0.35rem;
+}
+
+input {
+  border: 1px solid #cfd8d7;
+  border-radius: 8px;
+  font: inherit;
+  min-height: 44px;
+  padding: 0 0.8rem;
+}
+
+button {
+  background: #00837a;
+  border: 0;
+  border-radius: 8px;
+  color: #ffffff;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 800;
+  min-height: 46px;
+  padding: 0 1rem;
+}
+
+.success {
+  background: #e8f8f3;
+  border-radius: 8px;
+  color: #006b60;
+  font-weight: 800;
+  margin: 0;
+  padding: 0.75rem;
+}
+
+.not-found {
+  padding: clamp(1rem, 4vw, 4rem);
+}
+
+@media (max-width: 800px) {
+  .details,
+  dl {
+    grid-template-columns: 1fr;
+  }
+}

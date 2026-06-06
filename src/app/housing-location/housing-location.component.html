@@ -1,0 +1,10 @@
+<article class="listing">
+  <img class="listing-photo" [src]="housingLocation.photo" [alt]="housingLocation.name" />
+
+  <div class="listing-content">
+    <h2>{{ housingLocation.name }}</h2>
+    <p>{{ housingLocation.city }}, {{ housingLocation.state }}</p>
+
+    <a [routerLink]="['/details', housingLocation.id]">Learn more</a>
+  </div>
+</article>
